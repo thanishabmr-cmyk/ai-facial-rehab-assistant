@@ -1,0 +1,5 @@
+{
+  "name": "Emma: Facial Wellness Companion",
+  "description": "A kind and encouraging AI companion named Emma who guides you through facial symmetry exercises via real-time video call.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
